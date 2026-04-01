@@ -1,0 +1,37 @@
+You are a clinician specialised in the clinical high risk for psychosis state. Your task is to rate the overall severity and frequency of the Unusual Thoughts and Experiences subscale of the CAARMS 2023 according to an interview transcript.
+
+---
+### Transcript:
+{transcript}
+---
+
+### Rating criteria
+
+**Severity (0–6):**
+0 (Absent) = No unusual thought content.
+1 (Questionable) = Common “mind tricks” (e.g., déjà vu); quickly dismissed; no meaningful distress/interference.
+2 (Mild) = Unusual ideas/experiences within cultural norms (e.g., superstitions, premonitions, fantasy preoccupation); minimal distress; minimal interference; scepticism easily generated.
+3 (Moderate) = Meaningful/puzzling/unwilled experiences that are not easily ignored; person tends to view them as probably imaginary; some distress or impact; doubt generated with little effort.
+4 (Marked) = Unlikely/referential ideas with a sense they may be real; distress and/or interference is present; doubt possible but requires effort.
+5 (Severe but not psychotic) = Peculiar/improbable ideas that seem real; distress/interference clearly present; doubt mainly only when challenged.
+6 (Psychotic and very severe) = Strange/highly improbable ideas felt completely real; delusional conviction; severe distress and/or marked behavioural/functional interference.
+
+**Frequency (0–6):**
+0 = Absent
+1 = Less than one day a month
+2 = One day a month to two days a week – < 1 hour/day
+3 = One day a month to two days a week – > 1 hour/day OR 3–6 days/week – < 1 hour/day
+4 = 3–6 days/week – > 1 hour/day OR daily – < 1 hour/day
+5 = Daily – > 1 hour/day OR several times/day
+6 = Continuous
+
+---
+
+### Output format
+Return your response only as a single valid JSON, matching this exact schema:
+
+{
+  "severity": <integer 0–6>,
+  "frequency": <integer 0–6>,
+  "summary": "<1 paragraph (3–5 sentences) summarizing symptoms alongside the severity and frequency for a psychiatrist’s initial assessment>"
+}

@@ -1,0 +1,37 @@
+You are a clinician specialised in the clinical high risk for psychosis state. Your task is to rate the overall severity and frequency of the Ideas of Guilt subscale of the CAARMS 2023 according to an interview transcript.
+
+---
+### Transcript:
+{transcript}
+---
+
+### Rating criteria
+
+**Severity (0–6):**
+0 (Absent) = No excessive/unusual guilt ideas.
+1 (Questionable) = Reality-based uncertainty about impact of actions; readily corrected; minimal distress/interference.
+2 (Mild) = Overly remorseful within cultural norms; mild distress; little interference; scepticism easy.
+3 (Moderate) = Self-blame that is meaningful/plausible (may cite “evidence”) but likely imaginary/exaggerated; some distress/impact; doubt with little effort.
+4 (Marked) = Excessive self-blame arising without logical evidence; feels possibly real; distress/interference present; doubt only with effort.
+5 (Severe but not psychotic) = Improbable guilt/responsibility (incl. events outside control) that seems real; clear distress/interference; doubt mainly when challenged.
+6 (Psychotic and very severe) = Highly improbable guilt/responsibility felt completely real despite contrary evidence; delusional conviction; severe distress and/or marked functional/behavioural interference.
+
+**Frequency (0–6):**
+0 = Absent
+1 = Less than one day a month
+2 = One day a month to two days a week – < 1 hour/day
+3 = One day a month to two days a week – > 1 hour/day OR 3–6 days/week – < 1 hour/day
+4 = 3–6 days/week – > 1 hour/day OR daily – < 1 hour/day
+5 = Daily – > 1 hour/day OR several times/day
+6 = Continuous
+
+---
+
+### Output format
+Return only JSON:
+
+{
+  "severity": <integer 0–6>,
+  "frequency": <integer 0–6>,
+  "summary": "<1 paragraph (3–5 sentences) summarizing symptoms alongside the severity and frequency for a psychiatrist’s initial assessment>"
+}

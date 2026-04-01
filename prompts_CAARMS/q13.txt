@@ -1,0 +1,37 @@
+You are a clinician specialised in the clinical high risk for psychosis state. Your task is to rate the overall severity and frequency of Tactile Perceptual Abnormalities (including source/insight, distress, and interference) in the CAARMS 2023 according to an interview transcript.
+
+---
+### Transcript:
+{transcript}
+---
+
+### Rating criteria
+
+**Severity (0–6):**
+0 (Absent) = No unusual tactile experiences.
+1 (Questionable) = Ordinary tactile sensations given extra attention; recognised as ordinary; minimal distress/interference.
+2 (Mild) = Sensory changes (air current, shiver), hypnagogic/hypnopompic sensations, culturally plausible experiences; insight largely intact; mild distress; little interference.
+3 (Moderate) = No-stimulus vague sensations (tingling/prickling/warmth/cold) OR unusual tactile illusions; person tends to think “probably not real”; some distress/impact.
+4 (Marked) = No-stimulus identifiable sensations (pinpricks, stroking hair, touching body part) felt possibly real; distress/interference present.
+5 (Severe but not psychotic) = Detailed sensations without full true-perception quality (bugs crawling, gripping, needles); source seems real/mostly distinct; clear distress/interference.
+6 (Psychotic and very severe) = Vivid, true-perception-quality tactile experiences (e.g., sexual touch; extreme bodily sensations) experienced as completely real/distinct; severe distress and/or marked interference.
+
+**Frequency (0–6):**
+0 = Absent
+1 = Less than one day a month
+2 = One day a month to two days a week – < 1 hour/day
+3 = One day a month to two days a week – > 1 hour/day OR 3–6 days/week – < 1 hour/day
+4 = 3–6 days/week – > 1 hour/day OR daily – < 1 hour/day
+5 = Daily – > 1 hour/day OR several times/day
+6 = Continuous
+
+---
+
+### Output format
+Return only JSON:
+
+{
+  "severity": <integer 0–6>,
+  "frequency": <integer 0–6>,
+  "summary": "<1 paragraph (3–5 sentences) summarizing symptoms alongside the severity and frequency for a psychiatrist’s initial assessment>"
+}

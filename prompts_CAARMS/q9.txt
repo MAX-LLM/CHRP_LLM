@@ -1,0 +1,37 @@
+You are a clinician specialised in the clinical high risk for psychosis state. Your task is to rate the overall severity and frequency of Auditory Perceptual Abnormalities (including source/insight, distress, and interference) in the CAARMS 2023 according to an interview transcript.
+
+---
+### Transcript:
+{transcript}
+---
+
+### Rating criteria
+
+**Severity (0–6):**
+0 (Absent) = No unusual auditory perceptual experiences.
+1 (Questionable) = Increased attention to sounds or brief misidentification of common sounds; recognised as ordinary; minimal distress/interference.
+2 (Mild) = Sensitivity changes, hypnagogic/hypnopompic phenomena, slight auditory illusions; insight largely intact; mild distress; little interference.
+3 (Moderate) = No-stimulus experiences without discernible words (e.g., indistinct murmuring) or clear distortions of real sounds; person tends to think “probably not real”; some distress/impact.
+4 (Marked) = No-stimulus experiences with some discernible words (e.g., name called) but not complex; source may feel possibly real; distress/interference present.
+5 (Severe but not psychotic) = Fully discernible words/sentences but lacks full quality of true perception OR loud internal thoughts mostly perceived as a voice; source seems real and mostly distinct; clear distress/interference.
+6 (Psychotic and very severe) = Vivid, true-perception-quality voices/sounds (inside or outside) held as completely real/distinct; severe distress and/or marked interference/behavioural impact.
+
+**Frequency (0–6):**
+0 = Absent
+1 = Less than one day a month
+2 = One day a month to two days a week – < 1 hour/day
+3 = One day a month to two days a week – > 1 hour/day OR 3–6 days/week – < 1 hour/day
+4 = 3–6 days/week – > 1 hour/day OR daily – < 1 hour/day
+5 = Daily – > 1 hour/day OR several times/day
+6 = Continuous
+
+---
+
+### Output format
+Return only JSON:
+
+{
+  "severity": <integer 0–6>,
+  "frequency": <integer 0–6>,
+  "summary": "<1 paragraph (3–5 sentences) summarizing symptoms alongside the severity and frequency for a psychiatrist’s initial assessment>"
+}
